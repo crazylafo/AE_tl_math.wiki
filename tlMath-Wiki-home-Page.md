@@ -39,38 +39,40 @@ MATRIX NAME| TYPE INPUT | TYPE OUPUT| DESCRIPTION|
 `vec3_alpha[mat]`  | int   | float  | Access to the alpha channel from pixel around. mat is an integer between 0 and 8
 
 5.3 Effect UI parameters
-var1
-var2
-var3
-var4
-pt1_x
-pt1_y
-pt2_x
-pt2_y
-cl1_red
-cl1_green
-cl1_blue
-cl2_red
-cl2_green
-cl2_blue
+The plugin has some classical paramaters to comunicate with the other After Effects parameters, other effects ect. The next table describe the access to the value with the math Parser.
+NAME| TYPE | DESCRIPTION|
+`var1`|TYPE | DESCRIPTION|
+`var2`|TYPE | DESCRIPTION|
+`var3`|TYPE | DESCRIPTION|
+`var4`|TYPE | DESCRIPTION|
+`pt1_x`|TYPE | DESCRIPTION|
+`pt1_y`|TYPE | DESCRIPTION|
+`pt2_x`|TYPE | DESCRIPTION|
+`pt2_y`|TYPE | DESCRIPTION|
+`cl1_red`|TYPE | DESCRIPTION|
+`cl1_green`|TYPE | DESCRIPTION|
+`cl1_blue`|TYPE | DESCRIPTION|
+`cl2_red`|TYPE | DESCRIPTION|
+`cl2_green`|TYPE | DESCRIPTION|
+`cl2_blue`|TYPE | DESCRIPTION|
 
 5.4 Layer Properties
-layerWidth",miP->layerWidthF);
-                symbol_table.add_constant("layerHeight",miP->layerHeightF);
-                symbol_table.add_constant("layerTime_sec",miP->layerTime_Sec);
-                symbol_table.add_constant("layerTime_frame",miP->layerTime_Frame);
-                symbol_table.add_constant("layerDuration",miP->layerDuration);
-                symbol_table.add_constant("layerPosition_x", miP->layerPos_X);
-                symbol_table.add_constant("layerPosition_y", miP->layerPos_Y);
-                symbol_table.add_constant("layerPosition_z", miP->layerPos_Z);
-                symbol_table.add_constant("layerScale_z", miP->layerScale_X);
-                symbol_table.add_constant("layerScale_y", miP->layerScale_Y);
-symbol_table.add_constant("layerScale_z", miP->layerScale_Z);
+Access the transform properties of the current layer from the math expressions
+layerWidth"
+"layerHeight"
+"layerTime_sec";
+"layerDuration"
+"layerPosition_x"
+"layerPosition_y"
+"layerPosition_z"
+"layerScale_z"
+"layerScale_y"
+"layerScale_z"
 
 5.5
-                symbol_table.add_constant("compWidth", miP->compWidthF);
-                symbol_table.add_constant("compHeight", miP->compHeightF);
-                symbol_table.add_constant("compFps", miP->compFpsF);
+"compWidth"
+"compHeight"
+"compFps"
 
 
 7- FUNCTIONS
