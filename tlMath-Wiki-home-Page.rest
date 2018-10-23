@@ -10,9 +10,5 @@ Discover the plugin, write expression to the pixel level.
 
 5-THE VARIABLES
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 6- MORE EXEMPLES
