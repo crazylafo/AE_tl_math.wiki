@@ -10,9 +10,9 @@ Discover the plugin, write expression to the pixel level.
 
 5-THE VARIABLES
 
-| Command | Description |
-| --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 6- MORE EXEMPLES
