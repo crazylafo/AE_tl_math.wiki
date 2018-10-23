@@ -31,12 +31,47 @@ In the layout, the number 4 represents the current pixel, the other number repre
  3 | **4** | 5 |
  6 | 7 | 8 |
 
-MATRIXNAME| TYPE INPUT | TYPE OUPUT| DESCRIPTION|
+MATRIX NAME| TYPE INPUT | TYPE OUPUT| DESCRIPTION|
 ---------|--------|--------|--------|
 `vec3_red[mat]`  | int   | float  | Access to the red channel from pixel around. mat is an integer between 0 and 8
 `vec3_green[mat]`  | int   | float  | Access to the green channel from pixel around. mat is an integer between 0 and 8
 `vec3_blue[mat]`  | int   | float  | Access to the blue channel from pixel around. mat is an integer between 0 and 8
 `vec3_alpha[mat]`  | int   | float  | Access to the alpha channel from pixel around. mat is an integer between 0 and 8
+
+5.3 Effect UI parameters
+var1
+var2
+var3
+var4
+pt1_x
+pt1_y
+pt2_x
+pt2_y
+cl1_red
+cl1_green
+cl1_blue
+cl2_red
+cl2_green
+cl2_blue
+
+5.4 Layer Properties
+layerWidth",miP->layerWidthF);
+                symbol_table.add_constant("layerHeight",miP->layerHeightF);
+                symbol_table.add_constant("layerTime_sec",miP->layerTime_Sec);
+                symbol_table.add_constant("layerTime_frame",miP->layerTime_Frame);
+                symbol_table.add_constant("layerDuration",miP->layerDuration);
+                symbol_table.add_constant("layerPosition_x", miP->layerPos_X);
+                symbol_table.add_constant("layerPosition_y", miP->layerPos_Y);
+                symbol_table.add_constant("layerPosition_z", miP->layerPos_Z);
+                symbol_table.add_constant("layerScale_z", miP->layerScale_X);
+                symbol_table.add_constant("layerScale_y", miP->layerScale_Y);
+symbol_table.add_constant("layerScale_z", miP->layerScale_Z);
+
+5.5
+                symbol_table.add_constant("compWidth", miP->compWidthF);
+                symbol_table.add_constant("compHeight", miP->compHeightF);
+                symbol_table.add_constant("compFps", miP->compFpsF);
+
 
 7- FUNCTIONS
 
