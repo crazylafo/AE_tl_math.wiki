@@ -40,6 +40,7 @@ MATRIX NAME| TYPE INPUT | TYPE OUPUT| DESCRIPTION|
 
 5.3 Effect UI parameters
 The plugin has some classical paramaters to comunicate with the other After Effects parameters, other effects ect. The next table describe the access to the value with the math Parser.
+
 NAME| TYPE | DESCRIPTION|
 `var1`|TYPE | DESCRIPTION|
 `var2`|TYPE | DESCRIPTION|
