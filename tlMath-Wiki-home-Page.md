@@ -11,6 +11,7 @@ Discover the plugin, write expression to the pixel level.
 **5-THE VARIABLES**
 
 5.1 Pixel Access
+
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
 xL       | float  | Coordonate of the current pixel on the x axis|
