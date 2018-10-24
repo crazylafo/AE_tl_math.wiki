@@ -79,9 +79,11 @@ NAME| TYPE | DESCRIPTION|
 
 Access to the compositions properties
 
-`compWidth`|
-`compHeight` |
-`compFps` |
+NAME| TYPE | DESCRIPTION|
+---------|--------|--------|
+`compWidth`| float | 
+`compHeight` | float |
+`compFps` | float |
 
 
 7- FUNCTIONS
