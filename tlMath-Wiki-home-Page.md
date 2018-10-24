@@ -43,33 +43,37 @@ The plugin has some classical paramaters to comunicate with the other After Effe
 
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
-`var1`|TYPE | DESCRIPTION|
-`var2`|TYPE | DESCRIPTION|
-`var3`|TYPE | DESCRIPTION|
-`var4`|TYPE | DESCRIPTION|
-`pt1_x`|TYPE | DESCRIPTION|
-`pt1_y`|TYPE | DESCRIPTION|
-`pt2_x`|TYPE | DESCRIPTION|
-`pt2_y`|TYPE | DESCRIPTION|
-`cl1_red`|TYPE | DESCRIPTION|
-`cl1_green`|TYPE | DESCRIPTION|
-`cl1_blue`|TYPE | DESCRIPTION|
-`cl2_red`|TYPE | DESCRIPTION|
-`cl2_green`|TYPE | DESCRIPTION|
-`cl2_blue`|TYPE | DESCRIPTION|
+`var1`| float | Value of the slider variable 1 |
+`var2`| float | Value of the slider variable 2 |
+`var3`| float | Value of the slider variable 3 |
+`var4`| float | Value of the slider variable 4|
+`pt1_x`| float | X value of Point one |
+`pt1_y`| float | Y value of Point one |
+`pt2_x`| float | X value of Point Two |
+`pt2_y`| float  | Y value of Point Two  |
+`cl1_red`| float | red value of parameter Color One |
+`cl1_green`| float  | green value of parameter Color One |
+`cl1_blue`| float  | blue value of parameter Color One |
+`cl2_red`| float  | red value of parameter Color Two |
+`cl2_green`| float | green value of parameter Color Two |
+`cl2_blue`| float | blue value of parameter Color Two |
 
 5.4 Layer Properties
+
 Access the transform properties of the current layer from the math expressions
-layerWidth"
-"layerHeight"
-"layerTime_sec";
-"layerDuration"
-"layerPosition_x"
-"layerPosition_y"
-"layerPosition_z"
-"layerScale_z"
-"layerScale_y"
-"layerScale_z"
+
+NAME| TYPE | DESCRIPTION|
+---------|--------|--------|
+`layerWidth` |
+`layerHeight` |
+`layerTime_sec` |
+`layerDuration` |
+`layerPosition_x` |
+`layerPosition_y` |
+`layerPosition_z` |
+`layerScale_z` |
+`layerScale_y` |
+`layerScale_z` |
 
 5.5
 "compWidth"
