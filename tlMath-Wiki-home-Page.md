@@ -66,17 +66,17 @@ Access to the transform properties of the current layer from the math expression
 
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
-`layerWidth` | Width of the layer |
-`layerHeight` | height of the layer |
-`layerTime_sec` | Current time of the layer in seconds |
-`layerTime_frame` | Current time of the layer in frames |
-`layerDuration` | Duration of the layer |
-`layerPosition_x` | Position of the layer on the x axis | 
-`layerPosition_y` | Position of the layer on the y axis |
-`layerPosition_z` | Position of the layer on the z axis |
-`layerScale_z` | Scale of the layer  on the x axis | 
-`layerScale_y` | Scale of the layer  on the y axis | 
-`layerScale_z` | Scale of the layer  on the z axis | 
+`layerWidth` | float | Width of the layer |
+`layerHeight` | float | height of the layer |
+`layerTime_sec` | float | Current time of the layer in seconds |
+`layerTime_frame` | float | Current time of the layer in frames |
+`layerDuration` | float | Duration of the layer |
+`layerPosition_x` | float | Position of the layer on the x axis | 
+`layerPosition_y` | float | Position of the layer on the y axis |
+`layerPosition_z` | float | Position of the layer on the z axis |
+`layerScale_z` | float | Scale of the layer  on the x axis | 
+`layerScale_y` | float | Scale of the layer  on the y axis | 
+`layerScale_z` | float | Scale of the layer  on the z axis | 
 
 5.5 Composition properties
 
