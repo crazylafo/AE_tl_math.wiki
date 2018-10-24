@@ -60,7 +60,7 @@ NAME| TYPE | DESCRIPTION|
 
 5.4 Layer Properties
 
-Access the transform properties of the current layer from the math expressions
+Access to the transform properties of the current layer from the math expressions
 
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
@@ -76,9 +76,12 @@ NAME| TYPE | DESCRIPTION|
 `layerScale_z` |
 
 5.5
-"compWidth"
-"compHeight"
-"compFps"
+
+Access to the compositions properties
+
+`compWidth`|
+`compHeight` |
+`compFps` |
 
 
 7- FUNCTIONS
