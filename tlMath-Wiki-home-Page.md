@@ -23,6 +23,7 @@ NAME| TYPE | DESCRIPTION|
 `inP_luma` | float  | value of luma  from the current pixel|
 
 5.2 Matrix 3*3of pixels around
+
 You can access to the pixels around with the Vec3_channel[mat] function where mat is an integer between 0 and 8.
 In the layout, the number 4 represents the current pixel, the other number represents the index of each pixel arounds  
    
@@ -39,7 +40,8 @@ MATRIX NAME| TYPE INPUT | TYPE OUPUT| DESCRIPTION|
 `vec3_alpha[mat]`  | int   | float  | Access to the alpha channel from pixel around. mat is an integer between 0 and 8
 
 5.3 Effect UI parameters
-The plugin has some classical paramaters to comunicate with the other After Effects parameters, other effects ect. The next table describe the access to the value with the math Parser.
+
+The plugin has some classical parameters to communicate with the other After Effects parameters, other effects and the classical expressions. The next table describe the access to the value with the math Parser.
 
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
@@ -64,26 +66,27 @@ Access to the transform properties of the current layer from the math expression
 
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
-`layerWidth` |
-`layerHeight` |
-`layerTime_sec` |
-`layerDuration` |
-`layerPosition_x` |
-`layerPosition_y` |
-`layerPosition_z` |
-`layerScale_z` |
-`layerScale_y` |
-`layerScale_z` |
+`layerWidth` | Width of the layer |
+`layerHeight` | height of the layer |
+`layerTime_sec` | Current time of the layer in seconds |
+`layerTime_frame` | Current time of the layer in frames |
+`layerDuration` | Duration of the layer |
+`layerPosition_x` | Position of the layer on the x axis | 
+`layerPosition_y` | Position of the layer on the y axis |
+`layerPosition_z` | Position of the layer on the z axis |
+`layerScale_z` | Scale of the layer  on the x axis | 
+`layerScale_y` | Scale of the layer  on the y axis | 
+`layerScale_z` | Scale of the layer  on the z axis | 
 
-5.5
+5.5 Composition properties
 
 Access to the compositions properties
 
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
-`compWidth`| float | 
-`compHeight` | float |
-`compFps` | float |
+`compWidth`| float |  Width of the composition |
+`compHeight` | float | Height of the composition |
+`compFps` | float |   Return the parameter number of frame per seconds of the composition |
 
 
 7- FUNCTIONS
