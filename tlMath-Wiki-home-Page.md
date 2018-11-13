@@ -16,11 +16,15 @@ NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
 `xL`       | float  | Coordonate of the current pixel on the x axis|
 `yL`       | float  | Coordonate of the current pixel on the y axis|
-`inP_red`  | float  | value of red channel from the current pixel|
-`inP_green`| float  | value of green channel from the current pixel|
-`inP_blue` | float  |  value of blue channel from the current pixel|
-`inP_alpha`| float  |  value of alpha channel from the current pixel|
-`inP_luma` | float  | value of luma  from the current pixel|
+`in_red`  | float  | value of red channel from the current pixel|
+`in_green`| float  | value of green channel from the current pixel|
+`in_blue` | float  |  value of blue channel from the current pixel|
+`in_alpha`| float  |  value of alpha channel from the current pixel|
+`in_luma` | float  | value of luma  from the current pixel|
+`extL_red`| float  | value of red channel from the input layer with time and pixel offset|
+`extL_green`| float  | value of green channel from the input layer with time and pixel offset|
+`extL_blue`| float  | value of blue channel from the input layer with time and pixel offset|
+`extL_alpha`| float  | value of alphachannel from the input layer with time and pixel offset|
 
 5.2 Matrix 3*3of pixels around
 
@@ -29,7 +33,7 @@ In the layout, the number 4 represents the current pixel, the other number repre
    
  0 | 1 | 2 |
 ---|---|---|
- 3 | **4** | 5 |
+ 3 | **4 CURRENT PIXEL** | 5 |
  6 | 7 | 8 |
 
 MATRIX NAME| TYPE INPUT | TYPE OUPUT| DESCRIPTION|
