@@ -2,7 +2,14 @@ Welcome to the AE_tl_math wiki!
 
 Discover the plugin, write expression to the pixel level.
 
-1-THE UI
+HOW TO INSTALL
+extract the zip file in the folder : 
+On mac : /Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore/
+on Windows : C:\Program Files\Adobe\Common\Plug-ins\7.0\MediaCore\
+
+**1-THE UI**
+
+
 
 2- BASIC EXEMPLE
 
