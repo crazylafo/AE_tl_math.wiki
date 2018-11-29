@@ -14,11 +14,11 @@ on Windows : C:\Program Files\Adobe\Common\Plug-ins\7.0\MediaCore\
 
 2- BASIC EXEMPLE
 
-4-THE GRAMMAR
+3- RULES
 
-**5-THE VARIABLES**
+**4-THE VARIABLES**
 
-5.1 Pixel Access
+4.1 Pixel Access
 
 NAME| TYPE | DESCRIPTION|
 ---------|--------|--------|
@@ -34,7 +34,7 @@ NAME| TYPE | DESCRIPTION|
 `extL_blue`| float  | value of blue channel from the input layer with time and pixel offset|
 `extL_alpha`| float  | value of alphachannel from the input layer with time and pixel offset|
 
-5.2 Matrix 3*3of pixels around
+4.2 Matrix 3*3of pixels around
 
 You can access to the pixels around with the Vec3_channel[mat] function where mat is an integer between 0 and 8.
 In the layout, the number 4 represents the current pixel, the other number represents the index of each pixel arounds  
@@ -51,7 +51,7 @@ MATRIX NAME| TYPE INPUT | TYPE OUPUT| DESCRIPTION|
 `vec3_blue[mat]`  | int   | float  | Access to the blue channel from pixel around. mat is an integer between 0 and 8
 `vec3_alpha[mat]`  | int   | float  | Access to the alpha channel from pixel around. mat is an integer between 0 and 8
 
-5.3 Effect UI parameters
+4.3 Effect UI parameters
 
 The plugin has some classical parameters to communicate with the other After Effects parameters, other effects and the classical expressions. The next table describe the access to the value with the math Parser.
 
@@ -72,7 +72,7 @@ NAME| TYPE | DESCRIPTION|
 `cl2_green`| float | green value of parameter Color Two |
 `cl2_blue`| float | blue value of parameter Color Two |
 
-5.4 Layer Properties
+4.4 Layer Properties
 
 Access to the transform properties of the current layer from the math expressions
 
@@ -90,7 +90,7 @@ NAME| TYPE | DESCRIPTION|
 `layerScale_y` | float | Scale of the layer  on the y axis | 
 `layerScale_z` | float | Scale of the layer  on the z axis | 
 
-5.5 Composition properties
+4.5 Composition properties
 
 Access to the compositions properties
 
@@ -101,6 +101,6 @@ NAME| TYPE | DESCRIPTION|
 `compFps` | float |   Return the parameter number of frame per seconds of the composition |
 
 
-7- FUNCTIONS
+6- FUNCTIONS
 
-8- MORE EXEMPLES
+
