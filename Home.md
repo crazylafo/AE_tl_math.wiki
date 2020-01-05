@@ -50,9 +50,13 @@ The wiki will teach you the basic of this language but you should have a look to
 
  * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.
 
+***
+
 **3-Is it possible to load a preset without coding ?**
 
    Yes it's possible. When the setup is loaded, the first window you see it's a library. You can select a preset and click on "load and apply" button. More details here.
+
+***
 
 **4-Quick menu overview**
 1. The plugin.
