@@ -10,21 +10,21 @@ The code contains:
 ***
 **Table of contents**
 
-### 1-What is tl Math?
+###### 1-What is tl Math?
 
-### 2-What is GLSL?
+###### 2-What is GLSL?
 
-### 3-Is it possible to load a preset without coding ?
+###### 3-Is it possible to load a preset without coding ?
 
-### 4-Quick menu overview
+###### 4-Quick menu overview
 
-### 5-Expression vs full Shader
+###### 5-Expression vs full Shader
 
-### 6-Example step by step in expression rgb mode
+###### 6-Example step by step in expression rgb mode
 
-### 7-Example step by step in expression split mode
+###### 7-Example step by step in expression split mode
 
-### 8-Example step by step in glsl mode
+###### 8-Example step by step in glsl mode
 
 ***
 
@@ -52,16 +52,49 @@ The wiki will teach you the basic of this language but you should have a look to
 
 **3-Is it possible to load a preset without coding ?**
 
-   Yes it's possible. When the setup is loaded, the first window you see it's a library. You can select a preset and click on "load and apply" button. 
+   Yes it's possible. When the setup is loaded, the first window you see it's a library. You can select a preset and click on "load and apply" button. More details here.
 
 **4-Quick menu overview**
+1. The plugin.
+
+   When you apply the plug-in on a layer, you get a result like that:
+
+![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Effect_00.PNG)
+
+```
+ In the example, the effect is applied on a white solid. The result is the same.
+```
+
+ You get a lot of parameters: 3 button, 10 sliders, 10 points, 10 colors, 10 rotations and 4 layers. 
+But in fact those parameters do nothing, until you enter in the setup. But before to click on it, have a look to the three button.
+
+* Setup: will call the panel, to load, or to edit/write  a preset.
+* Effect description: Print the description of the preset. read=only
+* Reset preset: similar to After Effect reset button. But why this button? Because the after effect reset button will reset to the default preset inside the plug-in. But this button will keep you chosen preset but will reset to the preset's default values, defined in the panel.
+
+2. The Panel.
+  *The library (default menu)
+   When you open the panel, by the setup or by the After Effect extension menu you'll get something like this:
+  ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_00.PNG)
+
+   **The column on the left is the menu access**
+
+***
 
 **5-Expression vs full Shader**
 
+***
+
 **6-Example step by step in expression rgb mode**
+
+***
 
 **7-Example step by step in expression split mode**
 
+***
+
 **8-Example step by step in glsl mode**
+
+***
 
 **9-Preset structure in the json file**
