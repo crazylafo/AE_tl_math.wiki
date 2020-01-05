@@ -5,7 +5,10 @@ Tl Math Copyright (C) 2020 Thomas Laforge
 The code contains:
 * [json for modern c++ by Niels  Lohmann](https://github.com/nlohmann)
 * [ace.js library](https://github.com/ajaxorg/ace)
-* [Shadertoy examples with there own license] (https://shadertoy.com)
+* [Shadertoy examples with there own license](https://shadertoy.com)
+
+***
+**Table of contents**
 
 ### 1-What is tl Math?
 
@@ -22,8 +25,6 @@ The code contains:
 ### 7-Example step by step in expression split mode
 
 ### 8-Example step by step in glsl mode
-
-
 
 ***
 
@@ -50,7 +51,8 @@ The wiki will teach you the basic of this language but you should have a look to
  * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.
 
 **3-Is it possible to load a preset without coding ?**
-   Yes it's possible 
+
+   Yes it's possible. When the setup is loaded, the first window you see it's a library. You can select a preset and click on "load and apply" button. 
 
 **4-Quick menu overview**
 
