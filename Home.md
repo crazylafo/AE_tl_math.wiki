@@ -1,12 +1,19 @@
 **tl Math Wiki.**
 
+Tl Math Copyright (C) 2020 Thomas Laforge
+
+The code contains:
+* [json for modern c++ by Niels  Lohmann](https://github.com/nlohmann)
+* [ace.js library](https://github.com/ajaxorg/ace)
+* [Shadertoy examples with there own license] (https://shadertoy.com)
+
 ### 1-What is tl Math?
 
 ### 2-What is GLSL?
 
-### 3-How to quick load a preset without coding ?
+### 3-Is it possible to load a preset without coding ?
 
-### 4-Quick overview of the menus
+### 4-Quick menu overview
 
 ### 5-Expression vs full Shader
 
@@ -29,7 +36,7 @@ The plug-in interpret GLSL shaders, convert them to Effects, with customizable p
 
 **2- What is GLSL?**
 
-GLSL is a high level language made by the kronos group. It's written for graphic cards and is rendered in an opengl context. Video games use it since 2004 and opengl2, in 3d programs  but some vfx production tools also use it, like Autodesk Flame. A web and mobile version has been created: openglES. Some example on the web are based on this version but the plugin ***uses the glsl 330 version.***. (wich goes with openg 3.3) Don't worry most of openglES shaders work in 330.
+GLSL is a high level language made by the kronos group. It's written for graphic cards and is rendered in an opengl context. Video games use it since 2004 and opengl2, in 3d programs  but some vfx production tools also use it, like Autodesk Flame. A web and mobile version has been created: openglES. Some example on the web are based on this version but the plugin ***uses the glsl 330 version***. (wich goes with openg 3.3) Don't worry most of openglES shaders work in 330 version.
 On the hardware requirement, opengl 3.3 was realized ten years ago, so if you can use After Effect 2017 or higher the plugin may works. Each shaders installed  in the library works on an intel graphic card so don"t worry on this side.
 
 The wiki will teach you the basic of this language but you should have a look to some nice websites to learn it.
@@ -40,11 +47,12 @@ The wiki will teach you the basic of this language but you should have a look to
 
  * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate explore
 
- * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. 
+ * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.
 
-**3-How to  load  quickly a preset without coding ?**
+**3-Is it possible to load a preset without coding ?**
+   Yes it's possible 
 
-**4-Quick overview of the Menus**
+**4-Quick menu overview**
 
 **5-Expression vs full Shader**
 
