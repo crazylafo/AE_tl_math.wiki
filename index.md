@@ -1,8 +1,8 @@
 ## tl Math Wiki.
 
-##  What is tl Math?
+##  1-What is tl Math?
 
-##  What is GLSL?
+## 2-What is GLSL?
 
 ## 3- How to quick load a preset without coding ?
 
@@ -29,7 +29,13 @@ On the hardware requirement, opengl 3.3 was realized ten years ago, so if you ca
 
 The wiki will teach you the basic of this language but you should have a look to some nice websites to learn it.
 
-* [shadertoy](www.shadertoy.com)
+* [the book of shaders](https://thebookofshaders.com) In my opinion it's one of the best to enter in GLSL's world.
+
+* [shadertoy](www.shadertoy.com). It's the best library of shader. There are all type of shaders, from basic to complex. One of the creator team, Inigo Quilez has made a nice video tutorial for beginner https://www.youtube.com/watch?v=0ifChJ0nJfM.
+
+ * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate explore
+
+*[logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. 
 
 **3- How to  load  quickly a preset without coding ?**
 
