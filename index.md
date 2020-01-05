@@ -1,26 +1,31 @@
-# tl Math Wiki.
+**tl Math Wiki.**
 
-##  1-What is tl Math?
+### 1-What is tl Math?
 
-## 2-What is GLSL?
+### 2-What is GLSL?
 
-## 3- How to quick load a preset without coding ?
+### 3- How to quick load a preset without coding ?
 
-## 4- Quick overview of the menus
+### 4- Quick overview of the menus
 
-## 5- Expression vs full Shader
+### 5- Expression vs full Shader
 
-## 6- Example step by step in expression rgb mode
+### 6- Example step by step in expression rgb mode
 
-## 7- Example step by step in expression split mode
+### 7- Example step by step in expression split mode
 
-## 8- Example step by step in glsl mode
+### 8- Example step by step in glsl mode
 
+
+
+***
 
 **1- What is tlMath?**
  
 tlMath is an After Effect Hybrid add-on for After Effect. That means there is a plug-in side and a panel side.
 The plug-in interpret GLSL shaders, convert them to Effects, with customizable parameters. The panel side is the interface to write the shader, customize parameters, access to the library, give a name and tags to the preset, import or export it.
+
+***
 
 **2- What is GLSL?**
 
