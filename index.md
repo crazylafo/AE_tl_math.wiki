@@ -1,4 +1,4 @@
-## tl Math Wiki.
+# tl Math Wiki.
 
 ##  1-What is tl Math?
 
@@ -35,7 +35,7 @@ The wiki will teach you the basic of this language but you should have a look to
 
  * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate explore
 
-*[logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. 
+ *[logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. 
 
 **3- How to  load  quickly a preset without coding ?**
 
