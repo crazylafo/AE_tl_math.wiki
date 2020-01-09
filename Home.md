@@ -14,17 +14,11 @@ The code contains:
 
 ###### 2-What is GLSL?
 
-###### 3-Is it possible to load a preset without coding ?
+###### 3-Is it possible to load a preset without coding?
 
 ###### 4-Quick menu overview
 
 ###### 5-Expression vs full Shader
-
-###### 6-Example step by step in expression rgb mode
-
-###### 7-Example step by step in expression split mode
-
-###### 8-Example step by step in glsl mode
 
 ***
 
@@ -52,7 +46,7 @@ The wiki will teach you the basic of this language but you should have a look to
 
 ***
 
-**3-Is it possible to load a preset without coding ?**
+**3-Is it possible to load a preset without coding?**
 
    Yes it's possible. When the setup is loaded, the first window you see it's a library. You can select a preset and click on "load and apply" button. More details here.
 
@@ -81,12 +75,51 @@ But in fact those parameters do nothing, until you enter in the setup. But befor
    When you open the panel, by the setup or by the After Effect extension menu you'll get something like this:
   ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_00.PNG)
 
-   **The column on the left is the menu access**
-1. The library: the opened menu when you launch the panel. In this menu, you can look at the list of preset, made by default or presets you added in the library. The search bar can help you to search by name and by tags.
+**The column on the left is the menu access**
+
+* The library: the opened menu when you launch the panel. In this menu, you can look at the list of preset, made by default or presets you added in the library. The search bar can help you to search by name and by tags.
 ```
 The selected preset can be loaded and apply in Aftr Effect, clicking on "Load and Apply".
-Or if you want to code, you can send it to editor by clicking on "Open in Editor".
+Or if you want to code, you can send it to the editor by clicking on "Open in Editor".
 ```
+* The Preset Setting. In this menu:
+
+   * Write your preset name. It's not the file name but the name shown in library and in the plugin GUI.
+```
+ Special charcaters will be deleted if you use one of them.
+```
+
+   * Choose tags used with the search engine.
+
+   * Choose the coding langage. You can choose the oding langage mode between glsl330, (you will have to write the full shader) and the expression. Look at section 5-Expression vs full Shader for more informations.
+
+** Description: Edit text to write the description of the preset, Limited to 2048 characters. 
+
+* The Parameters Setting. In this menu:
+
+  * You define the name, and the default values when possible for each variables input in the glsl code, coming from after effet.
+
+  * composition settings. Those parameters are coming from the after effect's composition, so you cannot set default values, but you can write the name to identify it in the code.
+
+ * expressions settings. As for composition settings, you cannot set default vaues but you can write the name.
+
+ * layer settings. Choose the name for each layers (until 4 external layers and the source layer) and if the layer is visible in the plugin part.
+
+ * Sliders settings. You can write the name you want to the sliders, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?). a slider can take a value between -1000 and 1000, but the visible values are between 0 and 100, in floting points. 
+
+ * Points settings. You can write the name you want to the points, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?). 
+
+ * Checkboxes settings. You can write the name you want to the checkboxes, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?).
+
+ * Color settings. You can write the name you want to the color settings, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?).
+
+ * Rotation settings. You can write the name you want to the rotation settings, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?).
+
+
+
+
+ 
+  
 
 
 ***
@@ -95,16 +128,3 @@ Or if you want to code, you can send it to editor by clicking on "Open in Editor
 
 ***
 
-**6-Example step by step in expression rgb mode**
-
-***
-
-**7-Example step by step in expression split mode**
-
-***
-
-**8-Example step by step in glsl mode**
-
-***
-
-**9-Preset structure in the json file**
