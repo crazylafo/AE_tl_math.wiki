@@ -143,17 +143,17 @@ Pixel Coordonates | vec2 | in both expression mode, returns the pixel coordonate
 **5-Expression vs full Shader**
    
   The both mode are written in glsl. So why to modes ?
-   The Expression mode is for you if:
+* The Expression mode is for you if:
      * you begin in the glsl world
      * you like few lines of expression and don't want to import variable
      * you're shader have few functions or an be written in one
      * you wan't to affect quickly each color channels separetly.
-     *you want to do some experiment 
+     * you want to do some experiences
  
-  The full shader modeis for you if:
-     *you're a glsl coder.
-     *you're not afraid of lots on line
-     *you want to use a shader from a website 
+* The full shader modeis for you if:
+     * you're a glsl coder.
+     * you're not afraid of lots on line
+     * you want to use a shader from a website 
 
 ***
 
