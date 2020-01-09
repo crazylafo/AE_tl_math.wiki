@@ -119,11 +119,13 @@ camera zoom| vec3 | returns the camera's zoom value
 
 
  * expressions settings. As for composition settings, you cannot set default vaues but you can write the name.
+
+
 Parameter name | Type of variable | Function
 ------------ | ------------- | -------------
 current channel | float | In expression splited mode, returns the current channel (from the input)
 rgb channels | vec3| In expression RGB mode, returns the rgb channel (from the input)
-Pixel Coordonates | vec2 | in both expression mode, returns the pixel coordonate, equivalent of gl_FragCoord.
+Pixel Coordonates | vec2 | In both expression modes, returns the pixel coordonate, equivalent of gl_FragCoord.
 
  * layer settings. Choose the name for each layers (until 4 external layers and the source layer) and if the layer is visible in the plugin part. 
 
