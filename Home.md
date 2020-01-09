@@ -82,6 +82,12 @@ But in fact those parameters do nothing, until you enter in the setup. But befor
   ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_00.PNG)
 
    **The column on the left is the menu access**
+1. The library: the opened menu when you launch the panel. In this menu, you can look at the list of preset, made by default or presets you added in the library. The search bar can help you to search by name and by tags.
+```
+The selected preset can be loaded and apply in Aftr Effect, clicking on "Load and Apply".
+Or if you want to code, you can send it to editor by clicking on "Open in Editor".
+```
+
 
 ***
 
