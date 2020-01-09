@@ -101,30 +101,59 @@ Or if you want to code, you can send it to the editor by clicking on "Open in Ed
 
   * composition settings. Those parameters are coming from the after effect's composition, so you cannot set default values, but you can write the name to identify it in the code.
 
+
+Parameter name | Type of variable | Function
+------------ | ------------- | -------------
+time in seconds | vec2 | returns the layer time in seconds
+time in frames | vec2 | returns the layer time in frames
+frame rate | float | returns the layer frame rate
+resolution | vec2 | returns the resolution of the layer
+layer position | vec3 | returns the position of the layer in the composition
+layer scale | vec3 | returns the scale of the layer
+comp resolution | vec2 | returns the resolution of the composition
+camera position| vec3 | returns the position of the camera in the composition world
+camera target| vec3 | returns the position of the camera's target in the composition world
+camera rotation| vec3 | returns the rotation of the camera  in the composition world
+camera zoom| vec3 | returns the camera's zoom value
+
+
+
  * expressions settings. As for composition settings, you cannot set default vaues but you can write the name.
+Parameter name | Type of variable | Function
+------------ | ------------- | -------------
+current channel | float | In expression splited mode, returns the current channel (from the input)
+rgb channels | vec3| In expression RGB mode, returns the rgb channel (from the input)
+Pixel Coordonates | vec2 | in both expression mode, returns the pixel coordonate, equivalent of gl_FragCoord.
 
- * layer settings. Choose the name for each layers (until 4 external layers and the source layer) and if the layer is visible in the plugin part.
+ * layer settings. Choose the name for each layers (until 4 external layers and the source layer) and if the layer is visible in the plugin part. 
 
- * Sliders settings. You can write the name you want to the sliders, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?). a slider can take a value between -1000 and 1000, but the visible values are between 0 and 100, in floting points. 
+ * Sliders settings. You can write the name you want to the sliders, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?). a slider can take a **float value** between -1000 and 1000, but the visible values are between 0 and 100, in floting points. 
 
- * Points settings. You can write the name you want to the points, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?). 
+ * Points settings. You can write the name you want to the points, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?). **vec3 value**
 
- * Checkboxes settings. You can write the name you want to the checkboxes, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?).
-
- * Color settings. You can write the name you want to the color settings, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?).
-
- * Rotation settings. You can write the name you want to the rotation settings, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?).
+ * Checkboxes settings. You can write the name you want to the checkboxes, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?).**bool value**
 
 
+ * Color settings. You can write the name you want to the color settings, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?).**vec3 value**
 
-
- 
-  
-
+ * Rotation settings. You can write the name you want to the rotation settings, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?). **float value**
 
 ***
 
 **5-Expression vs full Shader**
+   
+  The both mode are written in glsl. So why to modes ?
+   The Expression mode is for you if:
+     * you begin in the glsl world
+     * you like few lines of expression and don't want to import variable
+     * you're shader have few functions or an be written in one
+     * you wan't to affect quickly each color channels separetly.
+     *you want to do some experiment 
+ 
+  The full shader modeis for you if:
+     *you're a glsl coder.
+     *you're not afraid of lots on line
+     *you want to use a shader from a website 
 
 ***
 
