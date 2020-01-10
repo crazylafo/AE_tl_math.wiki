@@ -158,15 +158,15 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordonat
   On the GUI side, you can have only the editor on the screen, or split with the others menu on the left side.
    Depending of your choice about the mode, the editor will have different window.
 
+
+   ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Menu_06.png)
  **expression group rgb mode**
-    ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_06.PNG)
+ 
+    ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Menu_07.png)
+**epxression split rgb mode**
 
- **epxression split rgb mode**
-    ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_05.PNG)
-
+    ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Menu_05.png)
  **glsl mode**
-     ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_05.PNG)
-
 
 
 ***
