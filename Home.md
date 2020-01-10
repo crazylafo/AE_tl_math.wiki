@@ -78,11 +78,12 @@ But in fact those parameters do nothing, until you enter in the setup. But befor
 
 2. The Panel.
    When you open the panel, by the setup or by the After Effect extension menu you'll get something like this:
-  ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_00.PNG)
+
+![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_00.PNG)
 
 **The column on the left is the menu access**
 
-* The library (default menu) : the opened menu when you launch the panel. In this menu, you can look at the list of preset, made by default or presets you added in the library. The search bar can help you to search by name and by tags.
+* The library (default menu): the opened menu when you launch the panel. In this menu, you can look at the list of preset, made by default or presets you added in the library. The search bar can help you to search by name and by tags.
 ```
 The selected preset can be loaded and apply in After Effect, clicking on "Load and Apply".
 Or if you want to code, you can send it to the editor by clicking on "Open in Editor".
