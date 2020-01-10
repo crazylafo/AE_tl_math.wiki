@@ -5,7 +5,7 @@ Tl Math Copyright (C) 2020 Thomas Laforge
 The code contains:
 * [json for modern c++ by Niels  Lohmann](https://github.com/nlohmann)
 * [ace.js library](https://github.com/ajaxorg/ace)
-* [Shadertoy examples with there own license](https://shadertoy.com)
+* [Shadertoy examples with their own licenses](https://shadertoy.com)
 
 ***
 **Table of contents**
@@ -35,11 +35,10 @@ The panel side is the interface to access to the library,to write shaders, custo
 
 **2- What is GLSL?**
 
-GLSL is a high level language made by the kronos group.It's written for graphic cards and is rendered in an opengl context. Video games use it since 2004 and opengl2. it can also be find in 3d programs and in some vfx production tools, like Autodesk Flame. A web and mobile versionof the langage has been created: openglES, for webGL.
+GLSL is a high level language made by the kronos group.It's written for graphic cards and is rendered in an opengl context. Video games use it since 2004 and opengl2. it can also be find in 3d programs and in some vfx production tools, like Autodesk Flame. A web and mobile version of the language has been created: openglES, for webGL.
 Each web sites about glsl are based on this version.
-The plugin ***uses the glsl 330 version***. (wich goes with openg 3.3) Don't worry most of openglES shaders work in 330 version.
-On the hardware requirement, opengl 3.3 was realized ten years ago, so if you can use After Effect 2017 or higher the plugin may works. Each shaders installed  in the library works on an intel graphic card  (uhd 600)so dont worry on this side.
-
+The plugin ***uses the glsl 330 version***. (witch goes with opengl 3.3) Don't worry most of openglES shaders work in 330 version.
+On the hardware requirement, opengl 3.3 was realized ten years ago, so if you can use After Effect 2017 or higher the plugin may works. Each shaders installed  in the library works on a low intel graphic card (uhd 620).
 The wiki will teach you the basic of this language but you should have a look to some nice websites to learn it.
 
 * [the book of shaders](https://thebookofshaders.com) In my opinion it's one of the best to enter in GLSL's world.
@@ -48,7 +47,7 @@ The wiki will teach you the basic of this language but you should have a look to
 
  * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate explore
 
- * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plugin. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.)
+ * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plug-in. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.)
 
 ***
 
@@ -59,7 +58,7 @@ The wiki will teach you the basic of this language but you should have a look to
 ***
 
 **4-Quick menu overview**
-1. The plugin.
+1. The plug-in.
 
    When you apply the plug-in on a layer, you get a result like that:
 
@@ -88,7 +87,12 @@ But in fact those parameters do nothing, until you enter in the setup. But befor
 The selected preset can be loaded and apply in After Effect, clicking on "Load and Apply".
 Or if you want to code, you can send it to the editor by clicking on "Open in Editor".
 ```
-* The Preset Setting. In this menu:
+* The Preset Setting. 
+    
+     ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Menu_04.png)
+
+
+    In this menu:
 
    * Write your preset name. It's not the file name but the name shown in library and in the plugin GUI.
 ```
@@ -102,6 +106,8 @@ Or if you want to code, you can send it to the editor by clicking on "Open in Ed
 ** Description: Edit text to write the description of the preset, Limited to 2048 characters. 
 
 * The Parameters Setting. In this menu:
+
+  ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Menu_03.png)
 
   * You define the name, and the default values when possible for each variables input in the GLSL code, coming from after effect.
 
@@ -142,7 +148,7 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordonat
  * Checkboxes settings. You can write the name you want to the checkboxes, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?).**bool value**
 
 
- * Color settings. You can write the name you want to the color settings, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?).**vec3 value**
+ * Colour settings. You can write the name you want to the colour settings, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?).**vec3 value**
 
  * Rotation settings. You can write the name you want to the rotation settings, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?). **float value**
 
