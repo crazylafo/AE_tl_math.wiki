@@ -133,6 +133,7 @@ camera zoom| vec3 | returns the camera's zoom value
  * expressions settings. As for composition settings, you cannot set default vaues but you can write the name.
 
 
+
 Parameter name | Type of variable | Function
 ------------ | ------------- | -------------
 current channel | float | In expression splited mode, returns the current channel (from the input)
@@ -151,6 +152,22 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordonat
  * Colour settings. You can write the name you want to the colour settings, the default values (3 dimensions) and if it's visible or not. (If not used, why showing it?).**vec3 value**
 
  * Rotation settings. You can write the name you want to the rotation settings, the default value (1 dimension) and if it's visible or not. (If not used, why showing it?). **float value**
+
+* The Editor Menu.
+  If you want to code, this menu is for you. Based on ace.js library, the editor highlight the GLSL grammar.
+  On the GUI side, you can have only the editor on the screen, or split with the others menu on the left side.
+   Depending of your choice about the mode, the editor will have different window.
+
+ **expression group rgb mode**
+    ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_06.PNG)
+
+ **epxression split rgb mode**
+    ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_05.PNG)
+
+ **glsl mode**
+     ![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_05.PNG)
+
+
 
 ***
 
