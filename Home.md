@@ -20,6 +20,10 @@ The code contains:
 
 ###### 5-Expression vs full Shader
 
+###### 6-Write an expression step by step
+
+###### 7-Write a full shader step by step 
+
 ***
 
 **1-What is tlMath?**
@@ -29,7 +33,7 @@ That means there is a plug-in side and a panel side.
 The plug-in interprets GLSL shaders, convert them to Effects, with customizable parameters.
 The panel side is the interface to access to the library,to write shaders, customize parameters and giving a name and tags to the preset, import or export it.
 
-  Minimal requierement: After Effect CC 2017 and higher. (cc2017 is now deprecated by Adobe, but the plugin project was based on it SDK) 
+  Minimal requirement: After Effect CC 2017 and higher. (cc2017 is now deprecated by Adobe, but the plug-in project was based on it SDK) 
 
 ***
 
@@ -204,10 +208,25 @@ rgb channel | vec3 | the expression for the rgb channels
 
 shader  | return expected | Function
 ------------ | ------------- | -------------
-vertex shader | vec4 (and vec2 uv) | the vertex shader. First operation in glsl. calculates gl_position and send informations to fragment shader.
-fragment shader | vec4 | Output the rgba channel. For now the main part of the work appends here. (v1.15)
+vertex shader | vec4 (and vec2 uv) | the vertex shader. First operation in glsl. calculates gl_position and send informations to fragment shader. In V 1.15 yo can work only with four vertices, so a bit limited but a setting is coming to add more.
+fragment shader | vec4 | Output the RGBA channel. For now the main part of the work appends here. (v1.15)
 
+***
+**6-Write an expression step by step**
+
+  In the first example we'll write a basic mix preset, to mix two layers, with an influence for each channel.
+  First of all, in preset setting choose "Math Expression Mode"
+  In parameters we need to access to an other layer, and we need three sliders. And we can hide the others. (hid points, checkboxes, rotations, color etc).
+  ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/tuto_01.PNG)
+  ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/tuto_02.PNG)
+
+let's start in red channel expression
+'''
+float result = texture(texture1, textUvs).r*slider_1/100;
+'''
+
+
+  In the second example will explain how to make the preset rgb_offset. The final user will make an offset of the source layer for each channel. So we need only three 3d points parameters, but we'll them as in 2d, don 't worry.
 
 
 ***
-
