@@ -138,7 +138,7 @@ Parameter name | Type of variable | Function
 ------------ | ------------- | -------------
 current channel | float | In expression splited mode, returns the current channel (from the input)
 rgb channels | vec3| In expression RGB mode, returns the rgb channel (from the input)
-Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordonate, equivalent of gl_FragCoord.
+Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordinate, equivalent of gl_FragCoord.
 
  * layer settings. Choose the name for each layers (until 4 external layers and the source layer) and if the layer is visible in the plug-in part. 
 
@@ -171,9 +171,14 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordonat
 
 ***
 
-**5-Expression vs full Shader**
+**5-Expression mode vs full Shader mode**
    
-  The both mode are written in GLSL. So why to modes ?
+  The both mode are written in GLSL. So why two modes ?
+  At the origin, the plug-in was imagined to rights some short expressions for the pixel worlds. But the first experiments were two slow working on the CPU side. So the plug-in switched to the GPU side, faster to interpret high level language, here the GLSL. But the plug-in still has an objective to be used by no professional coders, the same users of the after effect expressions world.
+
+⚠️  In verion 1.15, vertex shaders operation are very limited, so shouldn't use it for now. But in the future some new parameters will be there to play like on /www.vertexshaderart.com/ 
+
+ To sum up:  
 * The Expression mode is for you if:
      * you begin in the GLSL world
      * you like few lines of expression and don't want to import variable
@@ -183,8 +188,21 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordonat
  
 * The full shader models for you if:
      * you're a GLSL coder.
-     * you're not afraid of lots on line
-     * you want to use a shader from a website 
+     * you're not afraid of lots of lines
+     * you want to adapt a shader from a website 
+
+
+
+Expression channel | return expected | Function
+------------ | ------------- | -------------
+red channel | float | the expression for the red channel
+green channel | float | the expression for the green channel
+blue channel | float | the expression for the blue channel
+alpha channel | float | the expression for the alpha channel
+rgb channel | vec3 | the expression for the rgb channels
+
+
+
 
 ***
 
