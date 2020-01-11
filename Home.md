@@ -78,7 +78,7 @@ But in fact those parameters do nothing, until you enter in the setup. But befor
 2. The Panel.
    When you open the panel, by the setup or by the After Effect extension menu you'll get something like this:
 
-![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Menu_00.PNG)
+![](https://github.com/crazylafo/AE_tl_math/blobmaster/CEP/com.tl.math/imgs/docs/screenshots/Menu_00.PNG)
 
 **The column on the left is the menu access**
 
