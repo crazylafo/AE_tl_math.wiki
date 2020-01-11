@@ -221,9 +221,9 @@ fragment shader | vec4 | Output the RGBA channel. For now the main part of the w
   ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/tuto_02.PNG)
 
 let's start in red channel expression
-'''
+```
 float result = texture(texture1, textUvs).r*slider_1/100;
-'''
+```
 
 
   In the second example will explain how to make the preset rgb_offset. The final user will make an offset of the source layer for each channel. So we need only three 3d points parameters, but we'll them as in 2d, don 't worry.
