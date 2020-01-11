@@ -221,8 +221,19 @@ fragment shader | vec4 | Output the RGBA channel. For now the main part of the w
   ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/tuto_02.PNG)
 
 let's start in red channel expression
+
+```
+return inChannel
+```
+
+```
+float result = texture(texture1, textUvs).r
+return result;
+```
+
 ```
 float result = texture(texture1, textUvs).r*slider_1/100;
+return result;
 ```
 
 
