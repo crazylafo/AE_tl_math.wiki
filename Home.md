@@ -62,7 +62,7 @@ The wiki will teach you the basic of this language but you should have a look to
 
    When you apply the plug-in on a layer, you get a result like that:
 
-![](https://github.com/crazylafo/AE_tl_math/blob/master/docs/screenshots/Effect_00.PNG)
+![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Effect_00.PNG)
 
 ```
  In the example, the effect is applied on a white solid. The result is the same.
@@ -201,6 +201,11 @@ blue channel | float | the expression for the blue channel
 alpha channel | float | the expression for the alpha channel
 rgb channel | vec3 | the expression for the rgb channels
 
+
+shader  | return expected | Function
+------------ | ------------- | -------------
+vertex shader | vec4 (and vec2 uv) | the vertex shader. First operation in glsl. calculates gl_position and send informations to fragment shader.
+fragment shader | vec4 | Output the rgba channel. For now the main part of the work appends here. (v1.15)
 
 
 
