@@ -260,17 +260,20 @@ In the plug-in part, the slider is limited to 100 in visible value, (and 1000 is
 It's nice but only one color on the screen is a bit poor so let's import an other source layer.
 By default, the source layer is called texture0, the first new layer texture1 etc... 
 To load a texture use the function **texture(sampler2D, UV).**
+
      *The sampler2D is the content of the texture, coming from after effect. In expression mode, you don't have to import it, just use the chosen name in parameter settings.("texture1").
+
      *the UV: the pixel coordinate in the image, it's a normalized value. (expected between 0 and 1) From after Effect the plug-in give out_uvs function and textUvs. What are the differences ? textUvs convert the y coordinates from the After Effect world to opengl world. (so it's flopped vertically).
 
-⚠️  Don't forget we have to load only one channel of the texture get a float value
+⚠️ the texture function returns a vec4(red,green,blue,alpha).Don't forget we have to load only one channel of the texture get a float value, so we need the red channel only.
 
 ```
 float result = texture(texture1, textUvs).r;
 return result;
 ```
 We now got a copy of the red channel from the other layer. 
-Now let's make a mix (equivalent of over merge) with an influence from the slider. 
+ make a mix (equivalent of over merge) with an influence from the slider. 
+
 
 the mix function works with any types of variables, but they have to be same types. The last value is type of float. 
 We'll use the slider as influence.
@@ -280,6 +283,42 @@ We'll use the slider as influence.
 float result = mix( inChannel,texture(texture1, textUvs).r,slider_1/100);
 return result;
 ```
+
+Let's change the same "slider_1" to "red_mix". 
+  Go to the parameter settings menu.
+    Click on sliders button and replace the name. If you want to have fun, you can call it "john". 
+   :warning special characters except underscore are forbidden and may have conflict in GLSL part. 
+   Set the default value to 50.
+   We have to update the expression : 
+```
+float result = mix( inChannel,texture(texture1, textUvs).r,red_mix/100);
+return result;
+```
+   ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/tuto_03.PNG)
+
+   To finish, we also rename the two others "green_mix" and "blue_mix". Let's set default values to 50.
+
+   The last part of the first exercise: do the same in rgb expression mode. We have to output a vec3 value and in one block of expression.
+
+    -vec4 layer= texture(texture1, textUvs);//load the texture from the second layer.  
+
+    -vec3 newLayer = vec3(0.0); // create a black screen. In  GLSL if you want to set the same value on the  dimensions of a vector you can do vec(x) (val). x is the dimension of the vector and val the value to set for each dimension. The value must be defined as floating.
+
+    -let's do the same as in split expression mode: mix each channel. Note the channel from the source layer is called inputRgb (you can change it in parameter settings). it's a vec3 returning the rgb values.
+    
+    -return newLayer; //finish returning the mix value.
+
+
+```
+vec4 layer= texture(texture1, textUvs);
+vec3 newLayer = vec3(0.0);
+newLayer.r = mix( inputRgb.r, layer.r ,red_mix/100);
+newLayer.g = mix( inputRgb.g, layer.g ,green_mix/100);
+newLayer.b = mix( inputRgb.b, layer.b ,blue_mix/100);
+return newLayer;
+```
+ 
+
 
 
   In the second example will explain how to make the preset rgb_offset. The final user will make an offset of the source layer for each channel. So we need only three 3d points parameters, but we'll them as in 2d, don 't worry.
