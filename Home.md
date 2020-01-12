@@ -47,7 +47,7 @@ The wiki will teach you the basic of this language but you should have a look to
 
 * [the book of shaders](https://thebookofshaders.com) In my opinion it's one of the best to enter in GLSL's world.
 
-* [shadertoy](www.shadertoy.com). It's the best library of shader. There are all type of shaders, from basic to complex. One of the creator team, Inigo Quilez has made a nice video tutorial for beginner https://www.youtube.com/watch?v=0ifChJ0nJfM.
+* [shadertoy](www.shadertoy.com). It's the best library of shader. There are all type of shaders, from basic to complex. One of the creator team, Inigo Quilez has made a nice video tutorial for beginner https://www.youtube.com/watch?v=0ifChJ0nJfM.  Inside shadertoy there is also a nice tutorial to read/apply https://www.shadertoy.com/view/Md23DV
 
  * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate explore
 
@@ -174,13 +174,29 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordinat
 
 
 ***
+**5-Basic rules of GLSL**
+   
+  The GLSL grammar is similar to the C language but with some restrictions and some specifics (and nice) things.
+  The plug-in uses two shaders, the first is vertex shader, and the second the fragment shader. There are other types   of shaders in opengl world (geometry shaders, compute shaders and other stuff), but for now the plug-in use only vertex and fragment shaders.
+    *The vertex shaders is applied on each vertices sended by opengl. For now, the plug-in send only a 2d image, with 4 vertices so in this version vertex shader are a bit limited. (version 1.15), but with 3d models vertex shader is used to apply displacement, deformation etc. The vertex sahder cannot add vertices, or delete it can only change existing things.
 
-**5-Expression mode vs full Shader mode**
+    *The fragment shader (also called pixel shader) is applied on the pixels, it's the last step.
+
+    *As in C language, the GLSL language has variables, (global or local), functions, conditions etc.  
+
+    *Swizzling: you can easy swizzle some glsl variable. For example you got the **resolution** of the image. it's type of **vec2** that means this variable has two dimensions of type float. you can write resolution.x to get only the first dimension, resolution.y to access the second or resolution.xy for both. It's possible to do the same with colors. For exemple you get a **vec3 color** varaible. You want to access to the red channel: color.r, the green color.g and blue color.b. the alpha channel is the last one.
+      
+    *Think with normalized values. Whatever your color-space in After Effect, the color-space in glsl is in floating values between 0 and 1. The plug-in does the convertion in input and in ouput. Also when you do some image offset, displacement, you'll often have to convert values from parameters like points to normalized values. Look at the step by step example or the  rgb_offset preset
+
+    *In openGL word the origin of the image  (with (0,0) coordinates) is at the down left point of the image, in After Effect is on the top left. The examples show how to do the conversion.
+
+***
+**6-Expression mode vs full Shader mode**
    
   The both mode are written in GLSL. So why two modes ?
   At the origin, the plug-in was imagined to rights some short expressions for the pixel worlds. But the first experiments were two slow working on the CPU side. So the plug-in switched to the GPU side, faster to interpret high level language, here the GLSL. But the plug-in still has an objective to be used by no professional coders, the same users of the after effect expressions world.
 
-⚠️  In verion 1.15, vertex shaders operation are very limited, so shouldn't use it for now. But in the future some new parameters will be there to play like on /www.vertexshaderart.com/ 
+⚠️  In version 1.15, vertex shaders operation are very limited, so shouldn't use it for now. But in the future some new parameters will be there to play like on /www.vertexshaderart.com/ 
 
  To sum up:  
 * The Expression mode is for you if:
@@ -212,19 +228,25 @@ vertex shader | vec4 (and vec2 uv) | the vertex shader. First operation in glsl.
 fragment shader | vec4 | Output the RGBA channel. For now the main part of the work appends here. (v1.15)
 
 ***
-**6-Write an expression step by step**
+**7-Write an expression step by step**
 
   In the first example we'll write a basic mix preset, to mix two layers, with an influence for each channel.
-  First of all, in preset setting choose "Math Expression Mode"
-  In parameters we need to access to an other layer, and we need three sliders. And we can hide the others. (hid points, checkboxes, rotations, color etc).
+  * Open the default preset
+  * First of all, in preset setting choose "Math Expression Mode"
+  * At the top the editor menu, uncheck the checkbox "Use the same expression in RGB"
+  * In parameters we need to access to one other layer (hide the three others), and we need three sliders. And we can hide the others. (hid points, checkboxes, rotations, color etc).
   ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/tuto_01.PNG)
   ![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/tuto_02.PNG)
 
 let's start in red channel expression
 
+At the origin, your expression looks like that.
+  
 ```
-return inChannel
+return inChannel;
 ```
+Each expression much finish by return [float]. Only float variable are accepted.
+"inChannel" is the default name to get the input of the channel. In other words, this exression returns the same as in input.
 
 ```
 float result = texture(texture1, textUvs).r
