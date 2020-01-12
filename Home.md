@@ -175,20 +175,20 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordinat
 
 ***
 **5-Basic rules of GLSL**
-   
   The GLSL grammar is similar to the C language but with some restrictions and some specifics (and nice) things.
   The plug-in uses two shaders, the first is vertex shader, and the second the fragment shader. There are other types   of shaders in opengl world (geometry shaders, compute shaders and other stuff), but for now the plug-in use only vertex and fragment shaders.
-    *The vertex shaders is applied on each vertices sended by opengl. For now, the plug-in send only a 2d image, with 4 vertices so in this version vertex shader are a bit limited. (version 1.15), but with 3d models vertex shader is used to apply displacement, deformation etc. The vertex sahder cannot add vertices, or delete it can only change existing things.
 
-    *The fragment shader (also called pixel shader) is applied on the pixels, it's the last step.
+     * The vertex shaders is applied on each vertices loade dby opengl. For now, the plug-in send only a 2d image, with 4 vertices so in this version vertex shader are a bit limited. (version 1.15), but with 3d models vertex shader is used to apply displacement, deformation etc. The vertex shader cannot add vertices, or delete it can only change existing things.
 
-    *As in C language, the GLSL language has variables, (global or local), functions, conditions etc.  
+     * The fragment shader (also called pixel shader) is applied on the pixels, it's the last step. Most of the works happen here.
 
-    *Swizzling: you can easy swizzle some glsl variable. For example you got the **resolution** of the image. it's type of **vec2** that means this variable has two dimensions of type float. you can write resolution.x to get only the first dimension, resolution.y to access the second or resolution.xy for both. It's possible to do the same with colors. For exemple you get a **vec3 color** varaible. You want to access to the red channel: color.r, the green color.g and blue color.b. the alpha channel is the last one.
+     * As in C language, the GLSL language has variables, (global or local), functions, conditions etc.  
+
+     * Swizzling: you can easy swizzle some glsl variable. For example you got the **resolution** of the image. it's type of **vec2** that means this variable has two dimensions of type float. you can write resolution.x to get only the first dimension, resolution.y to access the second or resolution.xy for both. It's possible to do the same with colors. For exemple you get a **vec3 color** varaible. You want to access to the red channel: color.r, the green color.g and blue color.b. the alpha channel is the last one.
       
-    *Think with normalized values. Whatever your color-space in After Effect, the color-space in glsl is in floating values between 0 and 1. The plug-in does the convertion in input and in ouput. Also when you do some image offset, displacement, you'll often have to convert values from parameters like points to normalized values. Look at the step by step example or the  rgb_offset preset
+     * Think with normalized values. Whatever your color-space in After Effect, the color-space in glsl is in floating values between 0 and 1. The plug-in does the convertion in input and in ouput. Also when you do some image offset, displacement, you'll often have to convert values from parameters like points to normalized values. Look at the step by step example or the  rgb_offset preset
 
-    *In openGL word the origin of the image  (with (0,0) coordinates) is at the down left point of the image, in After Effect is on the top left. The examples show how to do the conversion.
+     * In openGL word the origin of the image  (with (0,0) coordinates) is at the down left point of the image, in After Effect is on the top left. The examples show how to do the conversion.
 
 ***
 **6-Expression mode vs full Shader mode**
@@ -246,15 +246,38 @@ At the origin, your expression looks like that.
 return inChannel;
 ```
 Each expression much finish by return [float]. Only float variable are accepted.
-"inChannel" is the default name to get the input of the channel. In other words, this exression returns the same as in input.
+"inChannel" is the default name to get the input of the channel. In other words, this expression returns the same image as in input.
+
+Now replace "inChannel" by slider_1 in the expression
+```
+return slider_1;
+```
+By default slider_1 is on 0 so no red channel. but if you push the slider higher than 1, you'll get the full value of red (if you're in 8bits you'll get 255, if you're in 16, 32768 and 1 in 32 bits). So let's normalize the slider_1 value.
+```
+return slider_1/100;
+```
+In the plug-in part, the slider is limited to 100 in visible value, (and 1000 is the max). So for the user it's nicer to get a percent value. if the  slider is set to 100, the red values is the maximum, 0 is the minimum.
+It's nice but only one color on the screen is a bit poor so let's import an other source layer.
+By default, the source layer is called texture0, the first new layer texture1 etc... 
+To load a texture use the function **texture(sampler2D, UV).**
+     *The sampler2D is the content of the texture, coming from after effect. In expression mode, you don't have to import it, just use the chosen name in parameter settings.("texture1").
+     *the UV: the pixel coordinate in the image, it's a normalized value. (expected between 0 and 1) From after Effect the plug-in give out_uvs function and textUvs. What are the differences ? textUvs convert the y coordinates from the After Effect world to opengl world. (so it's flopped vertically).
+
+⚠️  Don't forget we have to load only one channel of the texture get a float value
 
 ```
-float result = texture(texture1, textUvs).r
+float result = texture(texture1, textUvs).r;
 return result;
 ```
+We now got a copy of the red channel from the other layer. 
+Now let's make a mix (equivalent of over merge) with an influence from the slider. 
+
+the mix function works with any types of variables, but they have to be same types. The last value is type of float. 
+We'll use the slider as influence.
+   mix (source1, source2, float); 
 
 ```
-float result = texture(texture1, textUvs).r*slider_1/100;
+float result = mix( inChannel,texture(texture1, textUvs).r,slider_1/100);
 return result;
 ```
 
