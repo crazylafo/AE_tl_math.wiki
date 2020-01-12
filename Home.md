@@ -205,6 +205,7 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordinat
      * your shader have few functions or an be written in one
      * you want to affect quickly each colour channels separately.
      * you want to do some experiences
+     * ⚠️  In expression Mode, use common part to write functions, it s not possible in channel's expression.
  
 * The full shader models for you if:
      * you're a GLSL coder.
