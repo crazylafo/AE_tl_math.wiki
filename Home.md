@@ -178,15 +178,15 @@ Pixel Coordinates | vec2 | In both expression modes, returns the pixel coordinat
   The GLSL grammar is similar to the C language but with some restrictions and some specifics (and nice) things.
   The plug-in uses two shaders, the first is vertex shader, and the second the fragment shader. There are other types   of shaders in opengl world (geometry shaders, compute shaders and other stuff), but for now the plug-in use only vertex and fragment shaders.
 
-     * The vertex shaders is applied on each vertices loade dby opengl. For now, the plug-in send only a 2d image, with 4 vertices so in this version vertex shader are a bit limited. (version 1.15), but with 3d models vertex shader is used to apply displacement, deformation etc. The vertex shader cannot add vertices, or delete it can only change existing things.
+     * The vertex shaders is applied on each vertices loaded by opengl. For now, the plug-in send only a 2d image, with 4 vertices so in this version vertex shader are a bit limited. (version 1.15), but with 3d models vertex shader is used to apply displacement, deformation etc. The vertex shader cannot add vertices, or delete it can only change existing things.
 
      * The fragment shader (also called pixel shader) is applied on the pixels, it's the last step. Most of the works happen here.
 
      * As in C language, the GLSL language has variables, (global or local), functions, conditions etc.  
 
-     * Swizzling: you can easy swizzle some glsl variable. For example you got the **resolution** of the image. it's type of **vec2** that means this variable has two dimensions of type float. you can write resolution.x to get only the first dimension, resolution.y to access the second or resolution.xy for both. It's possible to do the same with colors. For exemple you get a **vec3 color** varaible. You want to access to the red channel: color.r, the green color.g and blue color.b. the alpha channel is the last one.
+     * Swizzling: you can easy swizzle some glsl variable. For example you got the **resolution** of the image. it's type of **vec2** that means this variable has two dimensions of type float. you can write resolution.x to get only the first dimension, resolution.y to access the second or resolution.xy for both. It's possible to do the same with colors. For exemple you get a **vec3 color** variable. You want to access to the red channel: color.r, the green color.g and blue color.b. the alpha channel is the last one.
       
-     * Think with normalized values. Whatever your color-space in After Effect, the color-space in glsl is in floating values between 0 and 1. The plug-in does the convertion in input and in ouput. Also when you do some image offset, displacement, you'll often have to convert values from parameters like points to normalized values. Look at the step by step example or the  rgb_offset preset
+     * Think with normalized values. Whatever your color-space in After Effect, the color-space in glsl is in floating values between 0 and 1. The plug-in does the conversion in input and in output. Also when you do some image offset, displacement, you'll often have to convert values from parameters like points to normalized values. Look at the step by step example or the  rgb_offset preset
 
      * In openGL word the origin of the image  (with (0,0) coordinates) is at the down left point of the image, in After Effect is on the top left. The examples show how to do the conversion.
 
@@ -231,6 +231,7 @@ fragment shader | vec4 | Output the RGBA channel. For now the main part of the w
 **7-Write an expression step by step**
 
   In the first example we'll write a basic mix preset, to mix two layers, with an influence for each channel.
+  The final result is in the library: tuto_mixer preset.
   * Open the default preset
   * First of all, in preset setting choose "Math Expression Mode"
   * At the top the editor menu, uncheck the checkbox "Use the same expression in RGB"
@@ -318,10 +319,4 @@ newLayer.b = mix( inputRgb.b, layer.b ,blue_mix/100);
 return newLayer;
 ```
  
-
-
-
-  In the second example will explain how to make the preset rgb_offset. The final user will make an offset of the source layer for each channel. So we need only three 3d points parameters, but we'll them as in 2d, don 't worry.
-
-
 ***
