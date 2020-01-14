@@ -85,7 +85,7 @@ The wiki will teach you the basic of this language but you should have a look to
 
    When you apply the plug-in on a layer, you get a result like that:
 
-![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Effect_00.PNG)
+![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Effect_00.png)
 
 ```
  In the example, the effect is applied on a white solid. The result is the same.
