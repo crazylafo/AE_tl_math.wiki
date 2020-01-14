@@ -28,20 +28,17 @@ The code contains:
 
 **1-What is tlMath?**
  
-tlMath is an After Effect Hybrid add-on for After Effect.
+tlMath is an After Effect Hybrid add-on.
 That means there is a plug-in side and a panel side.
 The plug-in interprets GLSL shaders, convert them to Effects, with customizable parameters.
-The panel side is the interface to access to the library,to write shaders, customize parameters and giving a name and tags to the preset, import or export it.
-
-  Minimal requirement: After Effect CC 2017 and higher. (cc2017 is now deprecated by Adobe, but the plug-in project was based on it SDK) 
-
+The panel side is the interface to access to the library, to write shaders, customize parameters and giving a name and tags to the preset, import or export it.
 ***
 
 **2- What is GLSL?**
 
-GLSL is a high level language made by the kronos group.It's written for graphic cards and is rendered in an opengl context. Video games use it since 2004 and opengl2. it can also be find in 3d programs and in some vfx production tools, like Autodesk Flame. A web and mobile version of the language has been created: openglES, for webGL.
-Each web sites about glsl are based on this version.
-The plugin ***uses the glsl 330 version***. (witch goes with opengl 3.3) Don't worry most of openglES shaders work in 330 version.
+GLSL is a high level language made by the kronos Group.It's written for graphic cards and is rendered in an OpenGL context. Video games use it since 2004 and OpenGL2. it can also be find in 3d programs and in some vfx production tools, like Autodesk Flame. A web and mobile version of the language has been created: OpenGLES, for webGL.
+Each web site about glsl are based on this version.
+The plugin ***uses the glsl 330 version***. (witch goes with opengl 3.3) Don't worry most of openglES shaders works in 330 version.
 On the hardware requirement, opengl 3.3 was realized ten years ago, so if you can use After Effect 2017 or higher the plugin may works. Each shaders installed  in the library works on a low intel graphic card (uhd 620).
 The wiki will teach you the basic of this language but you should have a look to some nice websites to learn it.
 
@@ -230,6 +227,8 @@ fragment shader | vec4 | Output the RGBA channel. For now the main part of the w
 
 ***
 **7-Write an expression step by step**
+
+  **EXERCISE I**
 
   In the first example we'll write a basic mix preset, to mix two layers, with an influence for each channel.
   The final result is in the library: tuto_mixer preset.
