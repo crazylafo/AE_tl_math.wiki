@@ -28,8 +28,10 @@ The code contains:
 
 **1-What is tlMath?**
  
-tlMath is an After Effect Hybrid add-on.
-That means there is a plug-in side and a panel side.
+tlMath is an After Effect Hybrid add-on. 
+With this add-on you can write your own effects filters or generator, using the GLSL language (a lot documented on the web) and the After Effect GUI. tlMaths also contains some presets, so if your afraid with code, use it as an effect library.
+
+Hybrid  means there is a plug-in side and a panel side.
 The plug-in interprets GLSL shaders, convert them to Effects, with customizable parameters.
 The panel side is the interface to access to the library, to write shaders, customize parameters and giving a name and tags to the preset, import or export it.
 ***
@@ -48,7 +50,7 @@ The wiki will teach you the basic of this language but you should have a look to
 
  * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate explore
 
- * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for autodesk Flame, but it's easy to adapt in the plug-in. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.)
+ * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for Autodesk Flame, but it's easy to adapt in the plug-in. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.)
 
 ***
 
