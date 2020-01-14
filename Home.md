@@ -81,7 +81,7 @@ The wiki will teach you the basic of this language but you should have a look to
 **4-Quick menu overview**
 
 
-1. The plug-in.
+**1. The plug-in.**
 
    When you apply the plug-in on a layer, you get a result like that:
 
@@ -116,8 +116,11 @@ Let’s take a closer look at the 3 buttons
 * Reset preset: similar to After Effect reset button. hy this button? Because the after effect reset button will reset to the default preset inside the plug-in. Here, this button will keep your chosen preset and will reset to the preset's default values, defined in the panel.
 
 
-2. The Panel.
-   When you open the panel, by the setup or by the After Effect extension menu you'll get something like this:
+**2. The Panel.**
+
+
+   When you open the panel, Either though the setup or the After Effect extension menu you'll get something like this:
+
 
 ![](https://github.com/crazylafo/AE_tl_math/blobmaster/CEP/com.tl.math/imgs/docs/screenshots/Menu_00.PNG)
 
