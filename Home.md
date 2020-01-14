@@ -29,38 +29,58 @@ The code contains:
 **1-What is tlMath?**
  
 tlMath is an After Effect Hybrid add-on. 
-With this add-on you can write your own effects filters or generator, using the GLSL language (a lot documented on the web) and the After Effect GUI. tlMaths also contains some presets, so if your afraid with code, use it as an effect library.
+With this add-on you can write your own effects filters or generator, using the GLSL language (a lot documented on the web) and the After Effect GUI. tlMath also contains some presets, so if your afraid with code, use it as an effect library.
 
 Hybrid  means there is a plug-in side and a panel side.
 The plug-in interprets GLSL shaders, convert them to Effects, with customizable parameters.
-The panel side is the interface to access to the library, to write shaders, customize parameters and giving a name and tags to the preset, import or export it.
+ Through the panel side you can:
+
+* access the library
+
+* write shaders
+
+* customize parameters/set up
+
+* rename and tag the preset
+
+* import and/or export it.
+
+
 ***
 
 **2- What is GLSL?**
 
-GLSL is a high level language made by the kronos Group.It's written for graphic cards and is rendered in an OpenGL context. Video games use it since 2004 and OpenGL2. it can also be find in 3d programs and in some vfx production tools, like Autodesk Flame. A web and mobile version of the language has been created: OpenGLES, for webGL.
-Each web site about glsl are based on this version.
-The plugin ***uses the glsl 330 version***. (witch goes with opengl 3.3) Don't worry most of openglES shaders works in 330 version.
-On the hardware requirement, opengl 3.3 was realized ten years ago, so if you can use After Effect 2017 or higher the plugin may works. Each shaders installed  in the library works on a low intel graphic card (uhd 620).
+GLSL is a high level language made by the kronos Group.It's written for graphic cards and is rendered in an OpenGL context. Video games use it since 2004 and OpenGL2. it can also be find in 3d programs and in some VFX production tools, like Autodesk Flame. A web and mobile version of the language has been created: OpenGL-ES, for webGL.
+Each web sites about GLSL are based on this API.
+
+The plugin ***uses the glsl 330 version***. (witch goes with OpenGL 3.3) Don't worry most of OpenGL-ES shaders works in 330 version.
+ Minimal requirement: After Effect CC 2017 and higher. (cc2017 is now deprecated by Adobe, but the plug-in project was based on it SDK).
+
+```
+Each shaders installed in the library has been tested on a low intel graphic card (intel UHD 620) in After Effect CC 2019
+```
+
 The wiki will teach you the basic of this language but you should have a look to some nice websites to learn it.
 
 * [the book of shaders](https://thebookofshaders.com) In my opinion it's one of the best to enter in GLSL's world.
 
 * [shadertoy](www.shadertoy.com). It's the best library of shader. There are all type of shaders, from basic to complex. One of the creator team, Inigo Quilez has made a nice video tutorial for beginner https://www.youtube.com/watch?v=0ifChJ0nJfM.  Inside shadertoy there is also a nice tutorial to read/apply https://www.shadertoy.com/view/Md23DV
 
- * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate explore
+ * [glsl-Sandbox](http://glslsandbox.com/) It's also a library but without search engine. So you can navigate to explore and find something randomly.
 
- * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for Autodesk Flame, but it's easy to adapt in the plug-in. (some of the library are based on shaders from this library themselves inspired by shadertoy's shaders.)
+ * [logik matchbook](https://logik-matchbook.org/). This website has a lot of glsl shaders written for Autodesk Flame, but easily adaptable in the plug-in. (some of the library are based on shaders from this library themselves inspired by Shadertoy's shaders.)
 
 ***
 
-**3-Is it possible to load a preset without coding?**
+**3-Is it possible to load a preset without coding ?**
 
-   Yes it's possible. When the setup is loaded, the first window you see it's a library. You can select a preset and click on "load and apply" button. More details in the next section, library menu. 
+   Yes it's possible. When the setup is loaded, the first window you see is a library. You can select a preset and click on the "load and apply" button. You’ll find more details in the next section on the library menu.
 
 ***
 
 **4-Quick menu overview**
+
+
 1. The plug-in.
 
    When you apply the plug-in on a layer, you get a result like that:
@@ -71,12 +91,30 @@ The wiki will teach you the basic of this language but you should have a look to
  In the example, the effect is applied on a white solid. The result is the same.
 ```
 
- You get a lot of parameters: 3 button, 10 sliders, 10 points, 10 colors, 10 rotations and 4 layers. 
-But in fact those parameters do nothing, until you enter in the setup. But before to click on it, have a look to the three button.
+  
 
-* Setup: will call the panel, to load, or to edit/write  a preset.
-* Effect description: Print the description of the preset. read=only
-* Reset preset: similar to After Effect reset button. But why this button? Because the after effect reset button will reset to the default preset inside the plug-in. But this button will keep you chosen preset but will reset to the preset's default values, defined in the panel.
+First look
+
+You get several parameters:
+
+3 button, 10 sliders, 10 points, 10 colors, 10 rotations and 4 layers.
+
+But you have to configure them first, if not,
+
+those parameters do nothing, until you enter in the setup.
+
+ 
+
+Let’s take a closer look at the 3 buttons
+
+ 
+
+* Setup : will call the panel, to load, or to edit/write a preset.
+
+* Effect description: Print the description of the preset. (read-only)
+
+* Reset preset: similar to After Effect reset button. hy this button? Because the after effect reset button will reset to the default preset inside the plug-in. Here, this button will keep your chosen preset and will reset to the preset's default values, defined in the panel.
+
 
 2. The Panel.
    When you open the panel, by the setup or by the After Effect extension menu you'll get something like this:
