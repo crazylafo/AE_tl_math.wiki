@@ -122,7 +122,7 @@ Let’s take a closer look at the 3 buttons
    When you open the panel, Either though the setup or the After Effect extension menu you'll get something like this:
 
 
-![](https://github.com/crazylafo/AE_tl_math/blobmaster/CEP/com.tl.math/imgs/docs/screenshots/Menu_00.png)
+![](https://github.com/crazylafo/AE_tl_math/blob/master/CEP/com.tl.math/imgs/docs/screenshots/Menu_00.png)
 
 **The column on the left is the menu access**
 
